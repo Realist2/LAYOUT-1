@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout 1</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<style>
+    .longheight {
+        height: 400px;
+    }
+
+    @media(max-width: 700px) {
+        .longheight {
+            height: 150px;
+        }
+    }
+</style>
+
+<body>
+    <div class="container text-light text-center">
+
+        <!-- HEADER -->
+        <div class="row mb-2">
+            <div class="col bg-primary py-3 d-flex justify-content-center align-items-center">
+                <h3>HEADER</h3>
+            </div>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="row">
+
+            <!-- INBOX -->
+            <div class="col-md-2 px-1">
+                <div class="bg-primary longheight d-flex justify-content-center align-items-center">
+                    <h3>INBOX</h3>
+                </div>
+            </div>
+
+            <!-- MESSAGE LIST -->
+            <div class="col-md-2 px-1">
+                <div class="bg-primary longheight d-flex justify-content-center align-items-center">
+                    <h3>Message List</h3>
+                </div>
+            </div>
+
+            <!-- MESSAGE -->
+            <div class="col-md-8 px-1">
+                <div class="bg-primary longheight d-flex justify-content-center align-items-center">
+                    <h3>Message</h3>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="row bg-primary mt-2">
+            <div class="col py-3 d-flex justify-content-center align-items-center">
+                <h3>Footer</h3>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>
